@@ -1,0 +1,12 @@
+node_modules/
+.dev.vars
+.wrangler/
+*.json.key
+lr1-api-key.json
+*-firebase-adminsdk-*.json
+.test-users.json
+firebase-debug.log
+*-firebase-adminsdk-*.json
+.test-users.json
+firebase-debug.log
+*-firebase-adminsdk-*.json

@@ -1,0 +1,9 @@
+{
+  "name": "lr1-tickets",
+  "main": "src/index.js",
+  "compatibility_date": "2026-09-01",
+  "vars": {
+    "FIREBASE_PROJECT_ID": "gemini-43cd3",
+    "FIREBASE_API_KEY": "AIzaSyBhU4A2Hbfoct3Kr8quR2h1AJIYqvnPMEk"
+  }
+}
